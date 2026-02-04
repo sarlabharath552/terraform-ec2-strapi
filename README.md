@@ -61,3 +61,6 @@ strapi_url = "http://56.228.29.243:1337"
 
 🧹 Cleanup
 terraform destroy
+
+## Pull Request Note
+This branch contains the final Terraform module-based EC2 deployment with Strapi using user data.
